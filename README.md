@@ -1,2 +1,2 @@
 # Mini-Calculatrice-python
-mon preier vrai projet python
+mon premier vrai projet python
